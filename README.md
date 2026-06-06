@@ -10,10 +10,9 @@ The system follows a structured pipeline to process video frames and assess driv
 
 1. **Camera Feed:** Captures live video stream from the vehicle's webcam or dashboard camera.
 2. **Image Pre-Processing & Face Detection:** Detects the driver's face within the frame using computer vision models.
-3. **Facial Landmark Tracking:** pinpoints specific coordinates around critical facial regions, focusing primarily on the **Eyes** and the **Mouth**.
+3. **Facial Landmark Tracking:** pinpoints specific coordinates around critical facial regions, focusing primarily on the **Eyes**.
 4. **Drowsiness Detection Logic:** 
    * Tracks the **Eye Aspect Ratio (EAR)** to detect prolonged eye closure (blinking vs. sleeping).
-   * Tracks the **Mouth Aspect Ratio (MAR)** to identify excessive yawning.
 5. **Alarm Generation:** If the EAR drops below a specific threshold for a set number of consecutive frames, the system flags the driver as "Drowsy" and plays an audio warning to alert them.
 
 ## 🚀 Key Features
